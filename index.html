@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Centre Institute & Software House — Topi</title>
+  <meta name="description" content="Computer, Software, Web, Graphic Design, Android, AutoCAD & Unity courses at Code Centre Institute & Software House, Topi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="brand-pill">
+          <span class="dot"></span>
+          <span id="inst-subtitle">Institute &amp; Software House</span>
+        </div>
+        <h1 class="brand-title" id="inst-name">CODE CENTRE</h1>
+      </div>
+      <div class="city-box">
+        <div class="city-name" id="inst-city">TOPI</div>
+        <div class="city-sub" id="inst-admissions">Admissions Open</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container urdu-banner-wrap">
+    <div class="urdu-banner">
+      <span class="spark">✦</span>
+      <span class="urdu-text" id="inst-urdu-tagline">اپنے بچوں کا قیمتی وقت ضائع ہونے سے بچائیں</span>
+      <span class="spark">✦</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Course Categories"></div>
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search any course or skill..." aria-label="Search courses" />
+      </div>
+    </div>
+
+    <div class="hint-bar">
+      <span>Click any course card to view fee, duration, schedule &amp; syllabus.</span>
+      <span id="course-count"></span>
+    </div>
+
+    <section id="featured-section" class="featured-grid"></section>
+
+    <div id="catalog-divider" class="section-divider">
+      <div class="divider-line"></div>
+      <div class="divider-pill">★ Complete Project Practice Included ★</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <section id="courses-section" class="courses-grid"></section>
+    <div id="empty-state" class="empty-state" style="display:none;">No matching courses found. Try another search or category.</div>
+
+    <section class="guarantee-bar">
+      <span class="guarantee-badge" id="inst-repeat-en">100% Free Course Repeat</span>
+      <div class="guarantee-urdu">
+        <span class="urdu-text" id="inst-repeat-ur">دوبارہ کورس دہرانا بالکل مفت ہے۔</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a id="footer-phone-link" class="contact-block" href="tel:03109348095">
+        <div class="phone-circle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="contact-label">Contact Us</div>
+          <div class="phone-number" id="inst-phone">0310-9348095</div>
+        </div>
+      </a>
+
+      <div class="address-block">
+        <div class="urdu-text" id="inst-address">کوڈ سینٹر انسٹیٹیوٹ، فرسٹ فلور، انور خان مارکیٹ، ٹوپی</div>
+        <div class="pin-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COURSE DETAILS MODAL -->
+  <div id="course-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-head-left">
+          <div class="modal-icon">
+            <img id="modal-icon-img" src="" alt="" />
+          </div>
+          <div>
+            <div class="modal-category" id="modal-category"></div>
+            <h2 class="modal-title" id="modal-title"></h2>
+          </div>
+        </div>
+        <button class="close-btn" id="modal-close" type="button" aria-label="Close course details">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="stats-grid">
+          <div class="stat-box highlight">
+            <div class="stat-label">Course Fee</div>
+            <div class="stat-value" id="modal-price"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Duration</div>
+            <div class="stat-value" id="modal-duration"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Level</div>
+            <div class="stat-value" id="modal-level" style="font-size:15px;"></div>
+          </div>
+        </div>
+
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="meta-note-box">
+          <div><strong>Class Schedule:</strong> <span id="modal-schedule"></span></div>
+          <div><strong>Project Practice:</strong> <span id="modal-project"></span></div>
+        </div>
+
+        <div id="modal-bonus-wrap" class="detail-section" style="display:none;">
+          <h4>Free Bonus Skills Included</h4>
+          <ul id="modal-bonus-list" class="detail-list"></ul>
+        </div>
+
+        <div class="detail-section">
+          <h4>What You Will Learn</h4>
+          <ul id="modal-curriculum-list" class="detail-list"></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-whatsapp" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Enroll / Ask on WhatsApp</a>
+          <a id="modal-call" class="btn-call" href="tel:03109348095">Call 0310-9348095</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/courses-data.js"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'codecentre_catalog_override_v1';
+
+      function loadCatalog() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && Array.isArray(parsed.courses)) {
+              return parsed;
+            }
+          }
+        } catch (err) {
+          console.warn('Could not read saved catalog override:', err);
+        }
+        return window.DEFAULT_COURSE_CATALOG;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      const catalog = loadCatalog();
+      const inst = catalog.institute || {};
+      const visibleCourses = (catalog.courses || []).filter((c) => c.visible !== false);
+
+      // Populate institute info
+      document.getElementById('inst-name').textContent = inst.name || 'CODE CENTRE';
+      document.getElementById('inst-subtitle').textContent = inst.subtitle || 'Institute & Software House';
+      document.getElementById('inst-city').textContent = inst.city || 'TOPI';
+      document.getElementById('inst-admissions').textContent = inst.admissionsBadge || 'Admissions Open';
+      document.getElementById('inst-urdu-tagline').textContent = inst.urduTagline || '';
+      document.getElementById('inst-repeat-en').textContent = inst.freeRepeatEnglish || '100% Free Course Repeat';
+      document.getElementById('inst-repeat-ur').textContent = inst.freeRepeatUrdu || '';
+      document.getElementById('inst-phone').textContent = inst.phone || '0310-9348095';
+      document.getElementById('inst-address').textContent = inst.addressUrdu || '';
+      const cleanDigits = (inst.phone || '03109348095').replace(/[^0-9]/g, '');
+      document.getElementById('footer-phone-link').href = 'tel:' + cleanDigits;
+      document.getElementById('modal-call').href = 'tel:' + cleanDigits;
+      document.getElementById('modal-call').textContent = 'Call ' + (inst.phone || '0310-9348095');
+
+      const categories = ['All Courses', ...Array.from(new Set(visibleCourses.map((c) => c.category).filter(Boolean)))];
+      let activeCategory = 'All Courses';
+      let searchQuery = '';
+
+      const filterTabsEl = document.getElementById('filter-tabs');
+      const featuredEl = document.getElementById('featured-section');
+      const coursesEl = document.getElementById('courses-section');
+      const dividerEl = document.getElementById('catalog-divider');
+      const emptyEl = document.getElementById('empty-state');
+      const countEl = document.getElementById('course-count');
+
+      function renderTabs() {
+        filterTabsEl.innerHTML = categories
+          .map(
+            (cat) =>
+              `<button type="button" class="filter-btn ${cat === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`
+          )
+          .join('');
+
+        filterTabsEl.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-cat');
+            renderTabs();
+            renderCourses();
+          });
+        });
+      }
+
+      function matchesFilter(course) {
+        const catMatch = activeCategory === 'All Courses' || course.category === activeCategory;
+        if (!catMatch) return false;
+        if (!searchQuery) return true;
+        const haystack = [
+          course.title,
+          course.category,
+          course.description,
+          ...(course.tags || []),
+          ...(course.bonusSkills || []),
+          ...(course.curriculum || [])
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(searchQuery);
+      }
+
+      function renderFeaturedCard(course) {
+        const isOffice = course.id === 'ms-office' || (course.bonusSkills && course.bonusSkills.length > 0);
+        const accentClass = isOffice ? 'accent-office' : 'accent-lang';
+
+        if (isOffice) {
+          return `
+            <button type="button" class="course-card featured-card ${accentClass}" data-course-id="${escapeHtml(course.id)}">
+              <div class="featured-top">
+                <img class="featured-logo" src="${escapeHtml(course.icon)}" alt="${escapeHtml(course.title)}" />
+                <span class="badge-green">${escapeHtml(course.badge || '★ Free Bonus Skills')}</span>
+              </div>
+              <div class="bonus-box">
+                <div class="bonus-title">${(course.bonusSkills || []).length} Bonus Skills Included Free</div>
+                <ul class="bonus-list">
+                  ${(course.bonusSkills || [])
+                    .map((b) => `<li><span class="check-icon">✓</span><span>${escapeHtml(b)}</span></li>`)
+                    .join('')}
+                </ul>
+              </div>
+              <div class="card-meta-footer">
+                <div class="meta-pills">
+                  <span class="price-pill">${escapeHtml(course.price)}</span>
+                  <span class="duration-pill">${escapeHtml(course.duration)}</span>
+                </div>
+                <span class="click-cta">Details &amp; Syllabus →</span>
+              </div>
+            </button>
+          `;
+        }
+
+        return `
+          <button type="button" class="course-card featured-card ${accentClass}" data-course-id="${escapeHtml(course.id)}">
+            <div class="featured-top">
+              <span class="badge-dark">${escapeHtml(course.title)}</span>
+              <span style="font-size:12px;font-weight:700;color:#64748b;">${escapeHtml(course.badge || 'Core Coding')}</span>
+            </div>
+            <div class="lang-visual">
+              <img src="${escapeHtml(course.icon)}" alt="${escapeHtml(course.title)}" />
+            </div>
+            <div class="tech-pills" style="justify-content:center;">
+              ${(course.tags || []).map((t) => `<span class="tech-pill">${escapeHtml(t)}</span>`).join('')}
+            </div>
+            <div class="card-meta-footer">
+              <div class="meta-pills">
+                <span class="price-pill">${escapeHtml(course.price)}</span>
+                <span class="duration-pill">${escapeHtml(course.duration)}</span>
+              </div>
+              <span class="click-cta">Details &amp; Syllabus →</span>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderStandardCard(course) {
+        const tintClass = 'tint-' + (course.tint || 'slate');
+        return `
+          <button type="button" class="course-card standard-card" data-course-id="${escapeHtml(course.id)}">
+            <div class="icon-box ${tintClass}">
+              <img src="${escapeHtml(course.icon)}" alt="${escapeHtml(course.title)}" />
+            </div>
+            <div class="card-body">
+              <div class="course-title">${escapeHtml(course.title)}</div>
+              <div class="tech-pills">
+                ${(course.tags || []).map((t) => `<span class="tech-pill">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <div class="card-meta-footer">
+                <div class="meta-pills">
+                  <span class="price-pill">${escapeHtml(course.price)}</span>
+                  <span class="duration-pill">${escapeHtml(course.duration)}</span>
+                </div>
+                <span class="click-cta">View →</span>
+              </div>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderCourses() {
+        const filtered = visibleCourses.filter(matchesFilter);
+        const featured = filtered.filter((c) => c.featured);
+        const standard = filtered.filter((c) => !c.featured);
+
+        countEl.textContent = `Showing ${filtered.length} of ${visibleCourses.length} courses`;
+
+        if (featured.length > 0) {
+          featuredEl.style.display = 'grid';
+          featuredEl.innerHTML = featured.map(renderFeaturedCard).join('');
+        } else {
+          featuredEl.style.display = 'none';
+          featuredEl.innerHTML = '';
+        }
+
+        if (standard.length > 0) {
+          dividerEl.style.display = 'flex';
+          coursesEl.style.display = 'grid';
+          coursesEl.innerHTML = standard.map(renderStandardCard).join('');
+        } else {
+          dividerEl.style.display = 'none';
+          coursesEl.style.display = 'none';
+          coursesEl.innerHTML = '';
+        }
+
+        emptyEl.style.display = filtered.length === 0 ? 'block' : 'none';
+
+        document.querySelectorAll('[data-course-id]').forEach((card) => {
+          card.addEventListener('click', () => {
+            const id = card.getAttribute('data-course-id');
+            const course = visibleCourses.find((c) => c.id === id);
+            if (course) openModal(course);
+          });
+        });
+      }
+
+      // MODAL LOGIC
+      const modalEl = document.getElementById('course-modal');
+      const modalCloseBtn = document.getElementById('modal-close');
+
+      function openModal(course) {
+        document.getElementById('modal-icon-img').src = course.icon || '';
+        document.getElementById('modal-icon-img').alt = course.title || '';
+        document.getElementById('modal-category').textContent = course.category || '';
+        document.getElementById('modal-title').textContent = course.title || '';
+        document.getElementById('modal-price').textContent = course.price || 'Contact for Fee';
+        document.getElementById('modal-duration').textContent = course.duration || 'Flexible';
+        document.getElementById('modal-level').textContent = course.level || 'All Levels';
+        document.getElementById('modal-desc').textContent = course.description || '';
+        document.getElementById('modal-schedule').textContent = course.schedule || 'Morning / Evening Batches';
+        document.getElementById('modal-project').textContent = course.projectPractice || 'Complete Project Practice Included';
+
+        const bonusWrap = document.getElementById('modal-bonus-wrap');
+        const bonusList = document.getElementById('modal-bonus-list');
+        if (course.bonusSkills && course.bonusSkills.length > 0) {
+          bonusWrap.style.display = 'block';
+          bonusList.innerHTML = course.bonusSkills
+            .map((item) => `<li><span class="check-icon">✓</span><span>${escapeHtml(item)}</span></li>`)
+            .join('');
+        } else {
+          bonusWrap.style.display = 'none';
+          bonusList.innerHTML = '';
+        }
+
+        const currList = document.getElementById('modal-curriculum-list');
+        currList.innerHTML = (course.curriculum || [])
+          .map((item) => `<li><span class="check-icon">✓</span><span>${escapeHtml(item)}</span></li>`)
+          .join('');
+
+        const waNumber = (inst.whatsappNumber || '923109348095').replace(/[^0-9]/g, '');
+        const waMsg = encodeURIComponent(
+          `Assalam-o-Alaikum, I want details & admission for "${course.title}" (Fee: ${course.price}, Duration: ${course.duration}) at Code Centre Topi.`
+        );
+        document.getElementById('modal-whatsapp').href = `https://wa.me/${waNumber}?text=${waMsg}`;
+
+        modalEl.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modalEl.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalEl.addEventListener('click', (e) => {
+        if (e.target === modalEl) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalEl.classList.contains('open')) closeModal();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderCourses();
+      });
+
+      renderTabs();
+      renderCourses();
+    })();
+  </script>
+</body>
+</html>
