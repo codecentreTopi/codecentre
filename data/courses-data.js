@@ -3,8 +3,8 @@
 
 window.DEFAULT_COURSE_CATALOG = {
   "institute": {
-    "name": "CODE CENTRE",
-    "subtitle": "Institute & Software House",
+    "name": "Institute & Software House",
+    "subtitle": "CODE CENTRE",
     "city": "TOPI",
     "admissionsBadge": "Admissions Open",
     "urduTagline": "اپنے بچوں کا قیمتی وقت ضائع ہونے سے بچائیں",
@@ -27,7 +27,7 @@ window.DEFAULT_COURSE_CATALOG = {
       "price": "PKR 12,000",
       "duration": "2 Months",
       "schedule": "Morning / Afternoon / Evening • 1 Hour Daily",
-      "level": "Beginner ",
+      "level": "Beginner Friendly",
       "projectPractice": "Practical Office Docs, Sheets & Presentations",
       "tags": [
         "MS Word",
@@ -229,7 +229,7 @@ window.DEFAULT_COURSE_CATALOG = {
       "category": "Web & App",
       "featured": false,
       "visible": true,
-      "icon": "assets/icons/androidlogo.png",
+      "icon": "assets/icons/android.png",
       "tint": "green",
       "badge": "Complete Project Practice",
       "price": "PKR 80,000",
@@ -332,6 +332,145 @@ window.DEFAULT_COURSE_CATALOG = {
         "C# Scripting for Player Controls & Enemies",
         "2D Platformer & 3D Game Mechanics",
         "UI, Sound Effects & Mobile/PC Build Export"
+      ]
+    },
+    {
+      "id": "course-1797225226937",
+      "title": "Facebook Ads",
+      "category": "Marketing",
+      "featured": false,
+      "visible": true,
+      "icon": "assets/icons/facebook.webp",
+      "tint": "blue",
+      "badge": "★ Real Ads Running Experience ★",
+      "price": "PKR 17,000",
+      "duration": "1 Months",
+      "schedule": "1 Hour Daily",
+      "level": "Beginner Friendly",
+      "projectPractice": "Live Meta Ads Campaign Setup, Audience Targeting & Budget Optimization",
+      "tags": [
+        "Meta Ads",
+        "Lead Generation",
+        "Live Campaigns",
+        "Freelancing",
+        "Digital Marketing"
+      ],
+      "description": "Master Facebook advertising from scratch with real, hands-on campaign execution. Learn how to set up Business Manager, target the right audience, design high-converting ad creatives, track results, and run profitable ad campaigns for businesses or freelancing clients.",
+      "bonusSkills": [
+        "Tiktok Ads",
+        "AI basic concept",
+        "Canva designing for post",
+        "Capcut basic reels and videos editing"
+      ],
+      "curriculum": [
+        "Meta Business Suite & Ads Manager Setup",
+        "Campaign Objectives: Awareness, Traffic, Leads & Sales",
+        "Audience Targeting, Custom ads.",
+        "WhatsApp Click-to-Chat Ad Campaigns"
+      ]
+    },
+    {
+      "id": "course-1797226649755",
+      "title": "TikTok Ads",
+      "category": "Marketing",
+      "featured": false,
+      "visible": true,
+      "icon": "assets/icons/tiktok.webp",
+      "tint": "blue",
+      "badge": "★ Real Ads Running Experience ★",
+      "price": "PKR 8,000",
+      "duration": "2 Weeks",
+      "schedule": "1 Hour Daily",
+      "level": "Beginner Friendly",
+      "projectPractice": "Live Ads Setup, Audience Targeting & Budget Optimization, Coins Buying",
+      "tags": [
+        "Tiktok ads",
+        "Digital Marketing"
+      ],
+      "description": "Learn how to grow TikTok accounts organically and run paid TikTok ad campaigns for brands, local businesses, and freelance clients.",
+      "bonusSkills": [
+        "AI basic concept",
+        "Canva designing for post"
+      ],
+      "curriculum": [
+        "Module 1: Fundamentals about reels",
+        "Module 2: add card and buying Coins",
+        "Module 3: promot real ad"
+      ]
+    },
+    {
+      "id": "course-1797227306776",
+      "title": "Digital Marketing",
+      "category": "Marketing",
+      "featured": false,
+      "visible": true,
+      "icon": "assets/icons/dg.png",
+      "tint": "blue",
+      "badge": "Complete Project Practice",
+      "price": "PKR 30,000",
+      "duration": "2 Months",
+      "schedule": "1 Hour Daily",
+      "level": "Beginner Friendly",
+      "projectPractice": "Multi-Channel Marketing Plan & Live Ad/Social Campaigns",
+      "tags": [
+        "seo",
+        "social media",
+        "meta",
+        "google business",
+        "google",
+        "canva",
+        "designing post"
+      ],
+      "description": "Build practical digital marketing skills across social media, search visibility, paid ads, and customer funnels to promote businesses or offer agency services.",
+      "bonusSkills": [
+        "Digital Catalog creation.",
+        "AI Basic.",
+        "Code Basic.",
+        "Designing basic.",
+        "Facebook ads.",
+        "Tiktok ads."
+      ],
+      "curriculum": [
+        "Module 1:Digital Marketing Fundamentals",
+        "Module 2: Social Media Management & Organic Growth Strategy ,Digital catalog.",
+        "Module 3:Paid Advertising Concepts & Audience Targeting",
+        "Module 4:Search Basics, Analytics & Campaign Reporting"
+      ]
+    },
+    {
+      "id": "course-1797324311937",
+      "title": "AI Basic",
+      "category": "artificial intelligence",
+      "featured": false,
+      "visible": true,
+      "icon": "assets/icons/ai.jpeg",
+      "tint": "blue",
+      "badge": "★ 100% Practical",
+      "price": "PKR 12,000",
+      "duration": "1 Months",
+      "schedule": "1 Hour Daily",
+      "level": "Beginner Friendly",
+      "projectPractice": "Hands-on AI Prompts, Image Generation, Voice Cloning & Video Creation",
+      "tags": [
+        "AI tools",
+        "Chatgpt",
+        "Gemni",
+        "AI video",
+        "Prompting"
+      ],
+      "description": "Master everyday AI tools for writing, office work, stunning graphics, text-to-speech voiceovers, AI video creation, and freelance earnings—no technical background required.",
+      "bonusSkills": [
+        "Effective Prompting",
+        "AI-Powered CV & Cover Letter Builders",
+        "Free AI Tools Alternative Guide"
+      ],
+      "curriculum": [
+        "Module 1: Getting Started (Intro to Everyday AI & Prompt Writing Basics)",
+        "Module 2: AI for Writing & Office (Emails, Blogs, Notes, Summaries, Presentations & Excel)",
+        "Module 3: AI Image Generation & Design (Prompts, Posters, Logos & Photo Editing",
+        "Module 4: AI Voice & Audio (Text-to-Speech)",
+        "Module 5: AI Video Generation (Text-to-Video, Talking Avatars, Reels)",
+        "Module 6: Workflows"
       ]
     }
   ]
