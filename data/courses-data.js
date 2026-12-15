@@ -436,6 +436,42 @@ window.DEFAULT_COURSE_CATALOG = {
         "Module 3:Paid Advertising Concepts & Audience Targeting",
         "Module 4:Search Basics, Analytics & Campaign Reporting"
       ]
+    },
+    {
+      "id": "course-1797324311937",
+      "title": "AI Basic",
+      "category": "artificial intelligence",
+      "featured": false,
+      "visible": true,
+      "icon": "assets/icons/ai.jpeg",
+      "tint": "blue",
+      "badge": "★ 100% Practical",
+      "price": "PKR 12,000",
+      "duration": "1 Months",
+      "schedule": "1 Hour Daily",
+      "level": "Beginner Friendly",
+      "projectPractice": "Hands-on AI Prompts, Image Generation, Voice Cloning & Video Creation",
+      "tags": [
+        "AI tools",
+        "Chatgpt",
+        "Gemni",
+        "AI video",
+        "Prompting"
+      ],
+      "description": "Master everyday AI tools for writing, office work, stunning graphics, text-to-speech voiceovers, AI video creation, and freelance earnings—no technical background required.",
+      "bonusSkills": [
+        "Effective Prompting",
+        "AI-Powered CV & Cover Letter Builders",
+        "Free AI Tools Alternative Guide"
+      ],
+      "curriculum": [
+        "Module 1: Getting Started (Intro to Everyday AI & Prompt Writing Basics)",
+        "Module 2: AI for Writing & Office (Emails, Blogs, Notes, Summaries, Presentations & Excel)",
+        "Module 3: AI Image Generation & Design (Prompts, Posters, Logos & Photo Editing",
+        "Module 4: AI Voice & Audio (Text-to-Speech)",
+        "Module 5: AI Video Generation (Text-to-Video, Talking Avatars, Reels)",
+        "Module 6: Workflows"
+      ]
     }
   ]
 };
