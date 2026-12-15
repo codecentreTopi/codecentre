@@ -443,7 +443,7 @@ window.DEFAULT_COURSE_CATALOG = {
       "category": "artificial intelligence",
       "featured": false,
       "visible": true,
-      "icon": "assets/icons/ai.jpeg",
+      "icon": "assets/icons/ai.png",
       "tint": "blue",
       "badge": "★ 100% Practical",
       "price": "PKR 12,000",
