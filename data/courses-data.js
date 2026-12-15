@@ -449,7 +449,7 @@ window.DEFAULT_COURSE_CATALOG = {
       "price": "PKR 12,000",
       "duration": "1 Months",
       "schedule": "1 Hour Daily",
-      "level": "Beginner Friendly",
+      "level": "Beginner",
       "projectPractice": "Hands-on AI Prompts, Image Generation, Voice Cloning & Video Creation",
       "tags": [
         "AI tools",
