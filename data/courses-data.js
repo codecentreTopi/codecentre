@@ -229,7 +229,7 @@ window.DEFAULT_COURSE_CATALOG = {
       "category": "Web & App",
       "featured": false,
       "visible": true,
-      "icon": "assets/icons/android.png",
+      "icon": "assets/icons/androidlogo.png",
       "tint": "green",
       "badge": "Complete Project Practice",
       "price": "PKR 80,000",
